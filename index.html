@@ -159,6 +159,37 @@
   .avail{display:inline-flex; align-items:center; gap:9px; font-family:var(--fmono); font-size:.8rem; color:var(--accent-ink); background:var(--accent-soft); border:1px solid color-mix(in srgb,var(--accent) 24%,transparent); border-radius:999px; padding:7px 15px 7px 13px; margin-bottom:24px}
   .avail .d{width:8px; height:8px; border-radius:50%; background:var(--signal); box-shadow:0 0 0 4px color-mix(in srgb,var(--signal) 22%,transparent)}
 
+  /* brand headline (roles) */
+  .roles{margin-top:22px; display:flex; flex-wrap:wrap; align-items:center; font-family:var(--fdisplay); font-weight:500; font-size:clamp(.92rem,1.3vw,1.06rem); line-height:1.6; color:var(--ink-soft)}
+  .roles span{white-space:nowrap}
+  .roles .sep{color:var(--line-strong); margin:0 11px}
+  .roles em{font-style:normal; color:var(--accent-ink)}
+  .roles-tag{margin-top:9px; font-size:.96rem; color:var(--muted); font-style:italic}
+
+  /* article corner */
+  .art-grid{display:grid; grid-template-columns:1.35fr .65fr; gap:22px}
+  @media(max-width:820px){ .art-grid{grid-template-columns:1fr} }
+  .post{display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:clamp(26px,3.5vw,42px); transition:border-color .15s}
+  .post:hover{border-color:var(--accent)}
+  .post-top{display:flex; align-items:center; gap:12px; margin-bottom:18px}
+  .post-tag{font-family:var(--fmono); font-size:.72rem; color:var(--accent-ink); background:var(--accent-soft); border-radius:6px; padding:3px 9px}
+  .post-date{font-family:var(--fmono); font-size:.74rem; color:var(--muted)}
+  .post h3{font-size:clamp(1.3rem,2.3vw,1.75rem); letter-spacing:-.015em; margin-bottom:14px; max-width:24ch}
+  .post > p{color:var(--ink-soft); font-size:1.04rem; max-width:54ch; line-height:1.55}
+  .post .post-link{margin-top:auto; padding-top:24px; font-weight:500; font-size:.95rem; color:var(--accent-ink); display:inline-flex; align-items:center; gap:8px}
+  .post .post-link svg{width:16px; height:16px}
+  .art-side{display:flex; flex-direction:column; gap:18px}
+  .follow{background:var(--accent); color:#fff; border-radius:var(--r); padding:28px 26px}
+  .follow h4{font-family:var(--fdisplay); font-weight:600; font-size:1.12rem; margin:0 0 8px; color:#fff; letter-spacing:-.01em}
+  .follow p{font-size:.9rem; color:rgba(255,255,255,.85); margin:0 0 18px}
+  .follow .fbtn{display:inline-flex; align-items:center; gap:8px; background:#fff; color:var(--accent-ink); font-weight:600; font-size:.88rem; padding:9px 16px; border-radius:8px}
+  .follow .fbtn svg{width:15px; height:15px}
+  .upnext{background:var(--surface); border:1px solid var(--line); border-radius:var(--r); padding:24px 24px; flex:1}
+  .upnext .k{font-family:var(--fmono); font-size:.72rem; color:var(--muted); margin-bottom:15px}
+  .upnext ul{list-style:none; margin:0; padding:0; display:grid; gap:13px}
+  .upnext li{font-size:.9rem; color:var(--ink-soft); line-height:1.42; padding-left:16px; position:relative}
+  .upnext li::before{content:""; position:absolute; left:0; top:7px; width:5px; height:5px; border-radius:50%; background:var(--accent)}
+
   /* work list */
   .work{border-top:1px solid var(--line)}
   .work a.row{display:grid; grid-template-columns:auto 1fr auto; gap:22px; align-items:baseline; padding:26px 4px; border-bottom:1px solid var(--line); transition:padding-left .18s, background .18s}
@@ -290,6 +321,7 @@
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#recognition">Recognition</a>
+      <a href="#articles">Writing</a>
       <a href="#contact" class="btn btn-ghost nav-cta" style="display:inline-flex">Contact</a>
       <button class="theme-btn" id="themeBtn" aria-label="Toggle colour theme" title="Toggle theme">
         <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -306,6 +338,10 @@
     <div class="hero-copy">
       <span class="avail"><span class="d" aria-hidden="true"></span>Open to TPM, PM &amp; content roles — available immediately</span>
       <h1>I turn the hardest parts of high-performance computing into <em>clarity people can build on.</em></h1>
+      <div class="roles">
+        <span>Technical Program Manager</span><span class="sep">·</span><span>Documentation Engineer</span><span class="sep">·</span><span>Technical Writer &amp; Manager</span><span class="sep">·</span><span>Career Transition Coach</span><span class="sep">·</span><span>Creator of <em>Technical Writing Uncensored</em></span>
+      </div>
+      <p class="roles-tag">Helping technical writers brand themselves.</p>
       <p class="lede">Senior Content Developer at Microsoft, leading cross-team programs across the HPC and AI infrastructure org — the Well-Architected reliability guide, the CAMP PM-enablement model, and AI-assisted quality operations. Twenty years pairing deep infrastructure fluency with the rigor to scope, sequence, and land complex, multi-team work.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#flagship">Explore my work</a>
@@ -426,7 +462,7 @@
         <div class="idx">03</div>
         <h3>Content Strategy &amp; IA</h3>
         <p>Information architectures mapped to how people learn — organised by customer journey and by user persona, not by product org chart.</p>
-        <div class="stack"><span class="chip">Journey mapping</span><span class="chip">Personas</span><span class="chip">YamlMime Hubs</span></div>
+        <div class="stack"><span class="chip">Journey mapping</span><span class="chip">Personas</span><span class="chip">Visio</span><span class="chip">Lucidchart</span></div>
       </article>
       <article>
         <div class="idx">04</div>
@@ -438,13 +474,13 @@
         <div class="idx">05</div>
         <h3>PM Enablement</h3>
         <p>Built and scaled the CAMP model across every Storage and HPC PM — getting 50% of them authoring content independently and running regular PM content hours.</p>
-        <div class="stack"><span class="chip">CAMP Counselor</span><span class="chip">PM content hours</span><span class="chip">Copilot Expert</span></div>
+        <div class="stack"><span class="chip">CAMP Counselor</span><span class="chip">Jira</span><span class="chip">Azure DevOps</span><span class="chip">PM content hours</span></div>
       </article>
       <article>
         <div class="idx">06</div>
         <h3>Discoverability &amp; Impact</h3>
         <p>SEO and measurement that turn good content into found content, with dashboards that tie documentation to real business outcomes.</p>
-        <div class="stack"><span class="chip">Technical SEO</span><span class="chip">Analytics</span><span class="chip">Quality metrics</span></div>
+        <div class="stack"><span class="chip">Technical SEO</span><span class="chip">Power BI</span><span class="chip">Quality metrics</span></div>
       </article>
     </div>
   </div>
@@ -486,8 +522,8 @@
 <section id="work">
   <div class="wrap">
     <div class="sec-head">
-      <p class="sec-tag">Selected work</p>
-      <h2>A sample of what I&#x2019;ve shipped</h2>
+      <p class="sec-tag">Selected programs</p>
+      <h2>Programs I&#x2019;ve scoped, sequenced, and shipped</h2>
     </div>
     <div class="work">
       <a class="row" href="#contact">
@@ -727,6 +763,42 @@
       <div class="pcard">
         <blockquote>GitHub Copilot Expert — recognised for delivering Garage Learn enablement sessions supporting Copilot certification prep.</blockquote>
         <div class="who">GitHub Copilot · Enablement</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES -->
+<section id="articles" style="background:var(--surface-2); border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="sec-tag">Technical Writing Uncensored</p>
+      <h2>A running series on content, programs, and getting unstuck</h2>
+      <p>A short post every couple of days — bridging technical content into TPM and PM work, and the career-transition playbook I&#x2019;m running in real time. No gatekeeping, no corporate gloss.</p>
+    </div>
+    <div class="art-grid">
+      <!-- Replace href with the post's LinkedIn permalink once you publish it -->
+      <a class="post" href="https://www.linkedin.com/in/padmalathasomashiandan/recent-activity/all/" target="_blank" rel="noopener">
+        <div class="post-top"><span class="post-tag">Career transition</span><span class="post-date">#1 · Dec 2026</span></div>
+        <h3>Your best work is invisible — and it&#x2019;s why you&#x2019;re stuck</h3>
+        <p>The evidence gap, and how the job you want already wants your skills — just under another name. Where the series begins.</p>
+        <span class="post-link">Read on LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+      </a>
+      <div class="art-side">
+        <div class="follow">
+          <h4>Follow the series</h4>
+          <p>New posts land on LinkedIn every couple of days.</p>
+          <a class="fbtn" href="https://www.linkedin.com/in/padmalathasomashiandan" target="_blank" rel="noopener">Follow on LinkedIn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+        <div class="upnext">
+          <div class="k">Up next</div>
+          <ul>
+            <li>The confidentiality triage: what you can actually show from NDA&#x2019;d work</li>
+            <li>Reading a job post like a translator: your skills under another name</li>
+            <li>From &#x201C;docs person&#x201D; to program owner, in three sentences</li>
+            <li>AI-assisted review, honestly: what it fixed and what it didn&#x2019;t</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
